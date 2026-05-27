@@ -25,7 +25,7 @@
     that implies there might be no solution (approximately) equal to the joint states leading to the given pose.
 
     So for evaluating solutions in cases like Translation*AxisAngle4D or Translation*AxisAngle*Norm4D,
-    we can only verify the information that is available and expected to stay unchanged bewteen the FK/IK passes,
+    we can only verify the information that is available and expected to stay unchanged between the FK/IK passes,
     such as positions -->
     <param name="position_only_check" value="true"/>
 

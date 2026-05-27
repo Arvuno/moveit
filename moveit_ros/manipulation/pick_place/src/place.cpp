@@ -150,7 +150,7 @@ bool PlacePlan::plan(const planning_scene::PlanningSceneConstPtr& planning_scene
           if (!attached_bodies.empty())
           {
             // if the user specified the name of the attached object to place, we check that indeed
-            // the group contains this attachd body
+            // the group contains this attached body
             if (!attached_object_name.empty())
             {
               bool found = false;
@@ -166,7 +166,7 @@ bool PlacePlan::plan(const planning_scene::PlanningSceneConstPtr& planning_scene
                 continue;
             }
 
-            // if we previoulsy have set the eef it means we have more options we could use, so things are ambiguous
+            // if we previously have set the eef it means we have more options we could use, so things are ambiguous
             if (eef)
             {
               ROS_ERROR_STREAM_NAMED("manipulation", "There are multiple end-effectors for group '"

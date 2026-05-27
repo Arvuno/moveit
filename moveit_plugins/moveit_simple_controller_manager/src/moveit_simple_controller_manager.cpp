@@ -74,7 +74,7 @@ public:
     {
       if (!isStruct(controller_list[i], { "name", "joints", "action_ns", "type" }))
       {
-        ROS_ERROR_STREAM_NAMED(LOGNAME, "name, joints, action_ns, and type must be specifed for each controller");
+        ROS_ERROR_STREAM_NAMED(LOGNAME, "name, joints, action_ns, and type must be specified for each controller");
         continue;
       }
 

@@ -259,7 +259,7 @@ void PlanningGroupsWidget::loadGroupsTree()
     loadGroupsTreeRecursive(group, nullptr);
   }
 
-  // Reenable Tree
+  // Re-enable Tree
   groups_tree_->setUpdatesEnabled(true);  // prevent table from updating until we are completely done
   groups_tree_->setDisabled(false);       // make sure we disable it so that the cellChanged event is not called
 
@@ -669,7 +669,7 @@ void PlanningGroupsWidget::deleteGroup()
   if (group.empty())
     return;
 
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   srdf::Model::Group* searched_group = config_data_->findGroupByName(group);
 
   // Confirm user wants to delete group
@@ -822,7 +822,7 @@ void PlanningGroupsWidget::addGroup()
 // ******************************************************************************************
 void PlanningGroupsWidget::saveJointsScreen()
 {
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   srdf::Model::Group* searched_group = config_data_->findGroupByName(current_edit_group_);
 
   // clear the old data
@@ -850,10 +850,10 @@ void PlanningGroupsWidget::saveJointsScreen()
 // ******************************************************************************************
 void PlanningGroupsWidget::saveLinksScreen()
 {
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   srdf::Model::Group* searched_group = config_data_->findGroupByName(current_edit_group_);
 
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   // clear the old data
   searched_group->links_.clear();
 
@@ -879,7 +879,7 @@ void PlanningGroupsWidget::saveLinksScreen()
 // ******************************************************************************************
 void PlanningGroupsWidget::saveChainScreen()
 {
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   srdf::Model::Group* searched_group = config_data_->findGroupByName(current_edit_group_);
 
   // Get a reference to the supplied strings
@@ -955,7 +955,7 @@ void PlanningGroupsWidget::saveChainScreen()
 // ******************************************************************************************
 void PlanningGroupsWidget::saveSubgroupsScreen()
 {
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   srdf::Model::Group* searched_group = config_data_->findGroupByName(current_edit_group_);
 
   // Check for cycles -------------------------------
@@ -1075,7 +1075,7 @@ bool PlanningGroupsWidget::saveGroupScreen()
   // Check if this is an existing group
   if (!current_edit_group_.empty())
   {
-    // Find the group we are editing based on the goup name string
+    // Find the group we are editing based on the group name string
     searched_group = config_data_->findGroupByName(current_edit_group_);
   }
 
@@ -1264,7 +1264,7 @@ void PlanningGroupsWidget::saveGroupScreenJoints()
   if (!saveGroupScreen())
     return;
 
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   loadJointsScreen(config_data_->findGroupByName(current_edit_group_));
   return_screen_ = GROUP;
 
@@ -1281,7 +1281,7 @@ void PlanningGroupsWidget::saveGroupScreenLinks()
   if (!saveGroupScreen())
     return;
 
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   loadLinksScreen(config_data_->findGroupByName(current_edit_group_));
   return_screen_ = GROUP;
 
@@ -1298,7 +1298,7 @@ void PlanningGroupsWidget::saveGroupScreenChain()
   if (!saveGroupScreen())
     return;
 
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   loadChainScreen(config_data_->findGroupByName(current_edit_group_));
   return_screen_ = GROUP;
 
@@ -1315,7 +1315,7 @@ void PlanningGroupsWidget::saveGroupScreenSubgroups()
   if (!saveGroupScreen())
     return;
 
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   loadSubgroupsScreen(config_data_->findGroupByName(current_edit_group_));
   return_screen_ = GROUP;
 

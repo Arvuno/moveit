@@ -180,7 +180,7 @@ TEST(World, AddRemoveShape)
     EXPECT_FALSE(world.hasObject("mix1"));
     EXPECT_TRUE(world.hasObject("ball2"));
 
-    // ask for nonexistant object
+    // ask for nonexistent object
     World::ObjectConstPtr obj3 = world.getObject("abc");
     EXPECT_FALSE(obj3);
   }

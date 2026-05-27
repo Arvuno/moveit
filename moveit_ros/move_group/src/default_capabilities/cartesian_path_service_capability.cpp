@@ -121,7 +121,7 @@ bool MoveGroupCartesianPathService::computeService(moveit_msgs::GetCartesianPath
     {
       if (req.max_step < std::numeric_limits<double>::epsilon())
       {
-        ROS_ERROR_NAMED(getName(), "Maximum step to take between consecutive configrations along Cartesian path"
+        ROS_ERROR_NAMED(getName(), "Maximum step to take between consecutive configurations along Cartesian path"
                                    "was not specified (this value needs to be > 0)");
         res.error_code.val = moveit_msgs::MoveItErrorCodes::FAILURE;
       }

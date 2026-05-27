@@ -235,7 +235,7 @@ bool ApproachAndTranslateStage::evaluate(const ManipulationPlanPtr& plan) const
       };
   plan->goal_sampler_->setVerbose(verbose_);
   std::size_t attempted_possible_goal_states = 0;
-  do  // continously sample possible goal states
+  do  // continuously sample possible goal states
   {
     for (std::size_t i = attempted_possible_goal_states; i < plan->possible_goal_states_.size() && !signal_stop_;
          ++i, ++attempted_possible_goal_states)

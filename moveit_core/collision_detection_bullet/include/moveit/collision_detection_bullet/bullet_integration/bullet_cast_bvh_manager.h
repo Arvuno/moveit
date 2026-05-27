@@ -57,13 +57,13 @@ public:
    * This is to be used for multi threaded applications. A user should make a clone for each thread. */
   BulletCastBVHManagerPtr clone() const;
 
-  /**@brief Set a single cast (moving) collision object's tansforms
+  /**@brief Set a single cast (moving) collision object's transforms
    *
    * This should only be used for moving objects.
    *
    * @param name The name of the object
-   * @param pose1 The start tranformation in world
-   * @param pose2 The end tranformation in world */
+   * @param pose1 The start transformation in world
+   * @param pose2 The end transformation in world */
   void setCastCollisionObjectsTransform(const std::string& name, const Eigen::Isometry3d& pose1,
                                         const Eigen::Isometry3d& pose2);
 

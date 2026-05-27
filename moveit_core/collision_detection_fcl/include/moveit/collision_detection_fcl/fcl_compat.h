@@ -65,7 +65,7 @@ using DistanceRequestd = fcl::DistanceRequest;
 class DistanceResult;
 using DistanceResultd = fcl::DistanceResult;
 class Plane;
-using Planed = fcl::Plane;
+using Planned = fcl::Plane;
 class Sphere;
 using Sphered = fcl::Sphere;
 class Box;

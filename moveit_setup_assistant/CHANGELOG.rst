@@ -46,7 +46,7 @@ Changelog for package moveit_setup_assistant
   * If overwriting fails: ``write gazebo\_*.urdf`` as fallback
 * Remove capabilities declaration from pipeline configs (`#3274 <https://github.com/ros-planning/moveit/issues/3274>`_)
 
-  Capabilities are global to the ``move_group`` node and not specific to pipleline configs.
+  Capabilities are global to the ``move_group`` node and not specific to pipeline configs.
   As the latter ones load their parameters into a namespace, e.g. ``/move_group/planning_pipelines/ompl/*``,
   loading a capability as suggested by the comments, didn't have any effect.
 * Expose ``world_name`` and ``world_pose`` args in ``*gazebo.launch`` (`#3238 <https://github.com/ros-planning/moveit/issues/3238>`_)
@@ -115,7 +115,7 @@ Changelog for package moveit_setup_assistant
 
     * Delay unpause to ensure that the robot's initial pose is actually held
     * Allow initial_joint_positions
-    * Load URDF via xacro if neccessary
+    * Load URDF via xacro if necessary
 
   * Rework ``moveit_controller_manager`` handling
 
@@ -172,7 +172,7 @@ Changelog for package moveit_setup_assistant
 
 * Load planning pipelines into their own namespace (`#2888 <https://github.com/ros-planning/moveit/issues/2888>`_)
 * Add ``jiggle_fraction`` arg to trajopt template (`#2858 <https://github.com/ros-planning/moveit/issues/2858>`_)
-* Only define ``default`` values for input argumens in ``*_planning_pipeline.launch`` templates (`#2849 <https://github.com/ros-planning/moveit/issues/2849>`_)
+* Only define ``default`` values for input arguments in ``*_planning_pipeline.launch`` templates (`#2849 <https://github.com/ros-planning/moveit/issues/2849>`_)
 * Mention (optional) Gazebo deps in package.xml templates (`#2839 <https://github.com/ros-planning/moveit/issues/2839>`_)
 * Create ``static_transform_publisher`` for each virtual joint type (`#2769 <https://github.com/ros-planning/moveit/issues/2769>`_)
 * Use $(dirname) in launch files (`#2748 <https://github.com/ros-planning/moveit/issues/2748>`_)
@@ -251,7 +251,7 @@ Changelog for package moveit_setup_assistant
 
 1.0.6 (2020-08-19)
 ------------------
-* [maint] Adapt repository for splitted moveit_resources layout (`#2199 <https://github.com/ros-planning/moveit/issues/2199>`_)
+* [maint] Adapt repository for split moveit_resources layout (`#2199 <https://github.com/ros-planning/moveit/issues/2199>`_)
 * [maint] Migrate to clang-format-10, fix warnings
 * [fix]   Define planning adapters for chomp planning pipeline (`#2242 <https://github.com/ros-planning/moveit/issues/2242>`_)
 * [maint] Remove urdf package as build_depend from package.xml (`#2207 <https://github.com/ros-planning/moveit/issues/2207>`_)
@@ -343,8 +343,8 @@ Changelog for package moveit_setup_assistant
 * [enhancement][GUI] added a setup assistant window icon (`#1028 <https://github.com/ros-planning/moveit/issues/1028>`_)
 * [enhancement][GUI] Planning Groups screen (`#1017 <https://github.com/ros-planning/moveit/issues/1017>`_)
 * [enhancement] use panda for test, and write test file in tmp dir (`#1042 <https://github.com/ros-planning/moveit/issues/1042>`_)
-* [enhancement] Added capabilties as arg to move_group.launch (`#998 <https://github.com/ros-planning/moveit/issues/998>`_)
-* [enhancement] Add moveit_setup_assistant as depenency of all ``*_moveit_config`` pkgs (`#1029 <https://github.com/ros-planning/moveit/issues/1029>`_)
+* [enhancement] Added capabilities as arg to move_group.launch (`#998 <https://github.com/ros-planning/moveit/issues/998>`_)
+* [enhancement] Add moveit_setup_assistant as dependency of all ``*_moveit_config`` pkgs (`#1029 <https://github.com/ros-planning/moveit/issues/1029>`_)
 * [maintenance] various compiler warnings (`#1038 <https://github.com/ros-planning/moveit/issues/1038>`_)
 * [enhancement] Improving gazebo integration. (`#956 <https://github.com/ros-planning/moveit/issues/956>`_, `#936 <https://github.com/ros-planning/moveit/issues/936>`_)
 * [maintenance] Renamed wedgits in setup assistant wedgit to follow convention (`#995 <https://github.com/ros-planning/moveit/issues/995>`_)
@@ -476,7 +476,7 @@ Changelog for package moveit_setup_assistant
 * Removed velocity scaling factor
 * Added a new 'velocity_scaling_factor' parameter to evenly reduce max joint velocity for all joints. Added documentation.
 * Simply renamed kin_model to robot_model for more proper naming convension
-* Added new launch file for controll Rviz with joystick
+* Added new launch file for control Rviz with joystick
 * use relative instead of absolute names for topics (to allow for namespaces)
 * Added planner specific parameters to ompl_planning.yaml emitter.
 * Added space after every , in function calls

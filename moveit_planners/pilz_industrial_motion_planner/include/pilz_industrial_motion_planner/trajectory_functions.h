@@ -183,7 +183,7 @@ bool isRobotStateEqual(const robot_state::RobotState& state1, const robot_state:
                        const std::string& joint_group_name, double epsilon);
 
 /**
- * @brief check if the robot state have zero velocity/acceleartion
+ * @brief check if the robot state have zero velocity/acceleration
  * @param state
  * @param group
  * @param EPSILON

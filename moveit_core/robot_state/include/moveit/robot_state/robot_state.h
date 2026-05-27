@@ -1270,14 +1270,14 @@ public:
   /** \brief Set all joints in \e group to random values near the value in \e seed.
    *  \e distance is the maximum amount each joint value will vary from the
    *  corresponding value in \e seed.  \e distance represents meters for
-   *  prismatic/postitional joints and radians for revolute/orientation joints.
+   *  prismatic/positional joints and radians for revolute/orientation joints.
    *  Resulting values are clamped within default bounds. */
   void setToRandomPositionsNearBy(const JointModelGroup* group, const RobotState& seed, double distance);
 
   /** \brief Set all joints in \e group to random values near the value in \e seed, using a specified random number generator.
    *  \e distance is the maximum amount each joint value will vary from the
    *  corresponding value in \e seed.  \e distance represents meters for
-   *  prismatic/postitional joints and radians for revolute/orientation joints.
+   *  prismatic/positional joints and radians for revolute/orientation joints.
    *  Resulting values are clamped within default bounds. */
   void setToRandomPositionsNearBy(const JointModelGroup* group, const RobotState& seed, double distance,
                                   random_numbers::RandomNumberGenerator& rng);
@@ -1287,7 +1287,7 @@ public:
    *  group.getActiveJointModels().  Each value in \e distances is the maximum
    *  amount the corresponding active joint in \e group will vary from the
    *  corresponding value in \e seed.  \e distance represents meters for
-   *  prismatic/postitional joints and radians for revolute/orientation joints.
+   *  prismatic/positional joints and radians for revolute/orientation joints.
    *  Resulting values are clamped within default bounds. */
   void setToRandomPositionsNearBy(const JointModelGroup* group, const RobotState& seed,
                                   const std::vector<double>& distances);
@@ -1297,7 +1297,7 @@ public:
    *  group.getActiveJointModels().  Each value in \e distances is the maximum
    *  amount the corresponding active joint in \e group will vary from the
    *  corresponding value in \e seed.  \e distance represents meters for
-   *  prismatic/postitional joints and radians for revolute/orientation joints.
+   *  prismatic/positional joints and radians for revolute/orientation joints.
    *  Resulting values are clamped within default bounds. */
   void setToRandomPositionsNearBy(const JointModelGroup* group, const RobotState& seed,
                                   const std::vector<double>& distances, random_numbers::RandomNumberGenerator& rng);
@@ -1309,7 +1309,7 @@ public:
    */
 
   /** \brief Update the transforms for the collision bodies. This call is needed before calling collision checking.
-      If updating link transforms or joint transorms is needed, the corresponding updates are also triggered. */
+      If updating link transforms or joint transforms is needed, the corresponding updates are also triggered. */
   void updateCollisionBodyTransforms();
 
   /** \brief Update the reference frame transforms for links. This call is needed before using the transforms of links

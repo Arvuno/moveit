@@ -798,7 +798,7 @@ FCLGeometryConstPtr createCollisionGeometry(const shapes::ShapeConstPtr& shape, 
     case shapes::PLANE:
     {
       const shapes::Plane* p = static_cast<const shapes::Plane*>(shape.get());
-      cg_g = new fcl::Planed(p->a, p->b, p->c, p->d);
+      cg_g = new fcl::Planned(p->a, p->b, p->c, p->d);
     }
     break;
     case shapes::SPHERE:

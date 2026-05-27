@@ -227,14 +227,14 @@ void InterpolatingController::execTrajectory(const moveit_msgs::RobotTrajectory&
 
   const std::vector<trajectory_msgs::JointTrajectoryPoint>& points = t.joint_trajectory.points;
   std::vector<trajectory_msgs::JointTrajectoryPoint>::const_iterator prev = points.begin(),  // previous via point
-      next = points.begin() + 1,  // currently targetted via point
+      next = points.begin() + 1,  // currently targeted via point
       end = points.end();
 
   ros::Time start_time = ros::Time::now();
   while (!cancelled())
   {
     ros::Duration elapsed = ros::Time::now() - start_time;
-    // hop to next targetted via point
+    // hop to next targeted via point
     while (next != end && elapsed > next->time_from_start)
     {
       ++prev;

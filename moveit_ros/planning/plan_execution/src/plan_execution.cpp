@@ -320,7 +320,7 @@ moveit_msgs::MoveItErrorCodes plan_execution::PlanExecution::executeAndMonitor(E
   for (std::size_t i = 0; i < plan.plan_components_.size(); ++i)
   {
     // \todo should this be in trajectory_execution ? Maybe. Then that will have to use kinematic_trajectory too;
-    // spliting trajectories for controllers becomes interesting: tied to groups instead of joints. this could cause
+    // splitting trajectories for controllers becomes interesting: tied to groups instead of joints. this could cause
     // some problems
     // in the meantime we do a hack:
 

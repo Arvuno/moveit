@@ -103,7 +103,7 @@ RobotPosesWidget::RobotPosesWidget(QWidget* parent, const MoveItConfigDataPtr& c
   // Set the planning scene
   config_data_->getPlanningScene()->setName("MoveIt Planning Scene");
 
-  // Collision Detection initializtion -------------------------------
+  // Collision Detection initialization -------------------------------
 
   // Setup the request
   request.contacts = true;
@@ -719,7 +719,7 @@ void RobotPosesWidget::loadDataTable()
     ++row;
   }
 
-  // Reenable
+  // Re-enable
   data_table_->setUpdatesEnabled(true);  // prevent table from updating until we are completely done
   data_table_->setDisabled(false);       // make sure we disable it so that the cellChanged event is not called
 

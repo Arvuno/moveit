@@ -82,7 +82,7 @@ TEST_F(MoveItConfigData, ReadingControllers)
   // Number of the planning groups defined in the model srdf
   size_t group_count = config_data->srdf_->srdf_model_->getGroups().size();
 
-  // Test that addDefaultControllers() did accually add a controller for the new_group
+  // Test that addDefaultControllers() did actually add a controller for the new_group
   EXPECT_EQ(config_data->getControllers().size(), group_count);
 
   // Temporary file used during the test and is deleted when the test is finished

@@ -56,7 +56,7 @@ namespace cached_ik_kinematics_plugin
     local density.
 
     @par External documentation
-    S. Brin, Near neighbor search in large metric spaces, in <em>Proc. 21st
+    S. Bring, Near neighbor search in large metric spaces, in <em>Proc. 21st
     Conf. on Very Large Databases (VLDB)</em>, pp. 574–584, 1995.
 
     B. Gipson, M. Moll, and L.E. Kavraki, Resolution independent density

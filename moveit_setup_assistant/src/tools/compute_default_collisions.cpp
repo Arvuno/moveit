@@ -341,7 +341,7 @@ void computeConnectionGraph(const moveit::core::LinkModel* start_link, LinkGraph
 {
   link_graph.clear();  // make sure the edges structure is clear
 
-  // Recurively build adj list of link connections
+  // Recursively build adj list of link connections
   computeConnectionGraphRec(start_link, link_graph);
 
   // Repeatidly check for links with no geometry and remove them, then re-check until no more removals are detected
@@ -435,7 +435,7 @@ unsigned int disableAdjacentLinks(planning_scene::PlanningScene& scene, LinkGrap
       }
     }
   }
-  // ROS_INFO("Disabled %d adjancent link pairs from collision checking", num_disabled);
+  // ROS_INFO("Disabled %d adjacent link pairs from collision checking", num_disabled);
 
   return num_disabled;
 }

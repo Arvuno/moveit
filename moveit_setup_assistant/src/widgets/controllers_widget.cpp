@@ -219,7 +219,7 @@ void ControllersWidget::loadControllersTree()
     loadToControllersTree(controller);
   }
 
-  // Reenable Tree
+  // Re-enable Tree
   controllers_tree_->setUpdatesEnabled(true);  // prevent table from updating until we are completely done
   controllers_tree_->setDisabled(false);       // make sure we disable it so that the cellChanged event is not called
   current_edit_controller_.clear();            // no controller is being edited
@@ -374,7 +374,7 @@ void ControllersWidget::deleteController()
   // Delete actual controller
   if (config_data_->deleteController(controller_name))
   {
-    ROS_INFO_STREAM_NAMED("Setup Assistant", "Controller " << controller_name << " deleted succefully");
+    ROS_INFO_STREAM_NAMED("Setup Assistant", "Controller " << controller_name << " deleted successfully");
   }
   else
   {
@@ -409,7 +409,7 @@ void ControllersWidget::addController()
 void ControllersWidget::addDefaultControllers()
 {
   if (!config_data_->addDefaultControllers())
-    QMessageBox::warning(this, "Error adding contollers", "No Planning Groups configured!");
+    QMessageBox::warning(this, "Error adding controllers", "No Planning Groups configured!");
   loadControllersTree();
 }
 
@@ -515,7 +515,7 @@ void ControllersWidget::previewSelectedGroup(const std::vector<std::string>& gro
 }
 
 // ******************************************************************************************
-// Called when an item is seleceted from the controllers tree
+// Called when an item is selected from the controllers tree
 // ******************************************************************************************
 void ControllersWidget::previewSelected(QTreeWidgetItem* selected_item, int /*column*/)
 {
@@ -671,7 +671,7 @@ bool ControllersWidget::saveControllerScreen()
   // Check if this is an existing controller
   if (!current_edit_controller_.empty())
   {
-    // Find the controller we are editing based on the goup name string
+    // Find the controller we are editing based on the group name string
     searched_controller = config_data_->findControllerByName(current_edit_controller_);
   }
 

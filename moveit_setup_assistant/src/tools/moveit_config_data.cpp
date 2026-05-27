@@ -739,7 +739,7 @@ std::vector<OMPLPlannerDescription> MoveItConfigData::getOMPLPlanners() const
                     "dist new state to nearest neighbor to disqualify as frontier. "
                     "default: 0.0 set in setup()");
   trrt.addParameter("frontier_node_ratio", "0.1", "1/10, or 1 nonfrontier for every 10 frontier. default: 0.1");
-  trrt.addParameter("k_constant", "0.0", "value used to normalize expresssion. default: 0.0 set in setup()");
+  trrt.addParameter("k_constant", "0.0", "value used to normalize expression. default: 0.0 set in setup()");
   planner_des.push_back(trrt);
 
   OMPLPlannerDescription prm("PRM", "geometric");
@@ -1895,7 +1895,7 @@ std::string MoveItConfigData::appendPaths(const std::string& path1, const std::s
 
 srdf::Model::Group* MoveItConfigData::findGroupByName(const std::string& name)
 {
-  // Find the group we are editing based on the goup name string
+  // Find the group we are editing based on the group name string
   srdf::Model::Group* searched_group = nullptr;  // used for holding our search results
 
   for (srdf::Model::Group& group : srdf_->groups_)
@@ -1965,7 +1965,7 @@ bool MoveItConfigData::addController(const ControllerConfig& new_controller)
 }
 
 // ******************************************************************************************
-// Used to add a sensor plugin configuation parameter to the sensor plugin configuration parameter list
+// Used to add a sensor plugin configuration parameter to the sensor plugin configuration parameter list
 // ******************************************************************************************
 void MoveItConfigData::addGenericParameterToSensorPluginConfig(const std::string& name, const std::string& value,
                                                                const std::string& /*comment*/)

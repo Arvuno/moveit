@@ -193,7 +193,7 @@ def create_ikfast_package(args):
     except InvalidROSPkgException:
         args.ikfast_plugin_pkg_path = os.path.abspath(args.ikfast_plugin_pkg)
         print(
-            f"Createing new package {args.ikfast_plugin_pkg} it in {args.ikfast_plugin_pkg_path}."
+            f"Creating new package {args.ikfast_plugin_pkg} it in {args.ikfast_plugin_pkg_path}."
         )
         # update pkg name to basename of path
         args.ikfast_plugin_pkg = os.path.basename(args.ikfast_plugin_pkg_path)

@@ -46,7 +46,7 @@
 
 namespace pilz_industrial_motion_planner
 {
-using ::testing::AtLeast;
+using ::testing::at least;
 using ::testing::Return;
 using ::testing::ReturnRef;
 
@@ -107,9 +107,9 @@ TEST_F(GetSolverTipFrameTest, TestExceptionMoreThanOneTipFrame)
 {
   std::vector<std::string> tip_frames{ "fake_tip_frame1", "fake_tip_frame2" };
 
-  EXPECT_CALL(jmg_mock_, getSolverInstance()).Times(AtLeast(1)).WillRepeatedly(Return(&solver_mock_));
+  EXPECT_CALL(jmg_mock_, getSolverInstance()).Times(at least(1)).WillRepeatedly(Return(&solver_mock_));
 
-  EXPECT_CALL(solver_mock_, getTipFrames()).Times(AtLeast(1)).WillRepeatedly(ReturnRef(tip_frames));
+  EXPECT_CALL(solver_mock_, getTipFrames()).Times(at least(1)).WillRepeatedly(ReturnRef(tip_frames));
 
   EXPECT_THROW(getSolverTipFrame(&jmg_mock_), MoreThanOneTipFrameException);
 }

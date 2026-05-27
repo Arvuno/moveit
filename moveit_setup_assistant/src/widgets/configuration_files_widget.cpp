@@ -196,8 +196,8 @@ void ConfigurationFilesWidget::setCheckSelected(bool checked)
 // ******************************************************************************************
 bool ConfigurationFilesWidget::loadGenFiles()
 {
-  GenerateFile file;          // re-used
-  std::string template_path;  // re-used
+  GenerateFile file;          // reused
+  std::string template_path;  // reused
   const std::string robot_name = config_data_->srdf_->robot_name_;
 
   gen_files_.clear();  // reset vector
@@ -245,7 +245,7 @@ bool ConfigurationFilesWidget::loadGenFiles()
   gen_files_.push_back(file);
 
   // -------------------------------------------------------------------------------------------------------------------
-  // CONIG FILES -------------------------------------------------------------------------------------------------------
+  // CONFIG FILES -------------------------------------------------------------------------------------------------------
   // -------------------------------------------------------------------------------------------------------------------
 
   // config/ --------------------------------------------------------------------------------------

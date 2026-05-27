@@ -104,7 +104,7 @@ Changelog for package moveit_kinematics
 
 1.0.6 (2020-08-19)
 ------------------
-* [maint] Adapt repository for splitted moveit_resources layout (`#2199 <https://github.com/ros-planning/moveit/issues/2199>`_)
+* [maint] Adapt repository for split moveit_resources layout (`#2199 <https://github.com/ros-planning/moveit/issues/2199>`_)
 * [maint] Migrate to clang-format-10
 * [maint] Optimize includes (`#2229 <https://github.com/ros-planning/moveit/issues/2229>`_)
 * Contributors: Markus Vieth, Robert Haschke, Michael Görner

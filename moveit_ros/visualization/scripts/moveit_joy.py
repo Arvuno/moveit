@@ -3,7 +3,7 @@
 
 # Software License Agreement (BSD License)
 #
-# Copyright (c) 2016, TORK (Tokyo Opensource Robotics Kyokai Association)
+# Copyright (c) 2016, TORQUE (Tokyo Opensource Robotics Kyokai Association)
 # All rights reserved.
 #
 # Redistribution and use in source and binary forms, with or without

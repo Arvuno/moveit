@@ -77,7 +77,7 @@
 namespace moveit_rviz_plugin
 {
 // ******************************************************************************************
-// Base class contructor
+// Base class constructor
 // ******************************************************************************************
 MotionPlanningDisplay::MotionPlanningDisplay()
   : PlanningSceneDisplay()
@@ -139,7 +139,7 @@ MotionPlanningDisplay::MotionPlanningDisplay()
                              plan_category_, SLOT(changedQueryGoalState()), this);
   query_marker_scale_property_ =
       new rviz::FloatProperty("Interactive Marker Size", 0.0f,
-                              "Specifies scale of the interactive marker overlayed on the robot. 0 is auto scale.",
+                              "Specifies scale of the interactive marker overlaid on the robot. 0 is auto scale.",
                               plan_category_, SLOT(changedQueryMarkerScale()), this);
   query_marker_scale_property_->setMin(0.0f);
 

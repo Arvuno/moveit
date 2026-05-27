@@ -252,7 +252,7 @@ TEST_F(BulletCollisionDetectionTester, DISABLED_ContinuousCollisionSelf)
   ASSERT_FALSE(res.collision);
   res.clear();
 
-  ROS_INFO_STREAM("Continous to continous collisions are not supported yet, therefore fail here.");
+  ROS_INFO_STREAM("Continuous to continuous collisions are not supported yet, therefore fail here.");
   ASSERT_TRUE(res.collision);
   res.clear();
 }

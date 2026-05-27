@@ -32,7 +32,7 @@ Changelog for package moveit_core
 * Consider distance field padding for spheres (`#3506 <https://github.com/ros-planning/moveit/issues/3506>`_)
 * Remove unused variables (`#3507 <https://github.com/ros-planning/moveit/issues/3507>`_)
 * Gracefully handle zero-size bodies in determineCollisionSpheres() (`#3504 <https://github.com/ros-planning/moveit/issues/3504>`_)
-* Use new API for providing RNG to make some test results more consistant (`#3501 <https://github.com/ros-planning/moveit/issues/3501>`_)
+* Use new API for providing RNG to make some test results more consistent (`#3501 <https://github.com/ros-planning/moveit/issues/3501>`_)
 * More URDF validation (`#3499 <https://github.com/ros-planning/moveit/issues/3499>`_)
 * PlanningRequestAdapterChain: Fix added_path_index vector (`#3464 <https://github.com/ros-planning/moveit/issues/3464>`_)
 * Constrain orocos_kdl to ROS melodic
@@ -326,7 +326,7 @@ Changelog for package moveit_core
 
 1.0.6 (2020-08-19)
 ------------------
-* [maint] Adapt repository for splitted moveit_resources layout (`#2199 <https://github.com/ros-planning/moveit/issues/2199>`_)
+* [maint] Adapt repository for split moveit_resources layout (`#2199 <https://github.com/ros-planning/moveit/issues/2199>`_)
 * [maint] Migrate to clang-format-10, Fix warnings
 * [maint] Optimize includes (`#2229 <https://github.com/ros-planning/moveit/issues/2229>`_)
 * [maint] Fix docs in robot_state.h (`#2215 <https://github.com/ros-planning/moveit/issues/2215>`_)
@@ -452,10 +452,10 @@ Changelog for package moveit_core
 * [fix] TFs in subgroups of rigidly-connected links (`#912 <https://github.com/ros-planning/moveit/issues/912>`_)
 * [fix] Chomp package handling issue `#1086 <https://github.com/ros-planning/moveit/issues/1086>`_ that was introduced in `ubi-agni/hotfix-#1012 <https://github.com/ubi-agni/hotfix-/issues/1012>`_
 * [fix] CurrentStateMonitor update callback for floating joints to handle non-identity joint origins `#984 <https://github.com/ros-planning/moveit/issues/984>`_
-* [fix] Eigen alignment issuses due to missing aligned allocation (`#1039 <https://github.com/ros-planning/moveit/issues/1039>`_)
+* [fix] Eigen alignment issues due to missing aligned allocation (`#1039 <https://github.com/ros-planning/moveit/issues/1039>`_)
 * [fix] illegal pointer access (`#989 <https://github.com/ros-planning/moveit/issues/989>`_)
 * [fix] reset moveit_msgs::RobotState.is_diff to false (`#968 <https://github.com/ros-planning/moveit/issues/968>`_) This fixes a regression introduced in `#939 <https://github.com/ros-planning/moveit/issues/939>`_.
-* [fix] continous joint limits are always satisfied (`#729 <https://github.com/ros-planning/moveit/issues/729>`_)
+* [fix] continuous joint limits are always satisfied (`#729 <https://github.com/ros-planning/moveit/issues/729>`_)
 * [maintenance] using LOGNAME variable rather than strings (`#1079 <https://github.com/ros-planning/moveit/issues/1079>`_)
 * [capability][chomp] Addition of CHOMP planning adapter for optimizing result of other planners (`#1012 <https://github.com/ros-planning/moveit/issues/1012>`_)
 * [enhancement] Add missing distance check functions to allValid collision checker (`#986 <https://github.com/ros-planning/moveit/issues/986>`_)
@@ -592,7 +592,7 @@ Changelog for package moveit_core
 * [sys] Install static libs `#251 <https://github.com/ros-planning/moveit_core/issues/251>`_
 * [enhance] Allow a RobotTrajectory to be initialized with a pointer joint model group `#245 <https://github.com/ros-planning/moveit_core/issues/245>`_
 * [doc] Better documentation and formatting `#244 <https://github.com/ros-planning/moveit_core/issues/244>`_
-* Contributors: Alexis Ballier, Bastian Gaspers, Christian Dornhege, Dave Coleman, Gary Servin, Ioan A Sucan, Isaac I.Y. Saito, Jim Mainprice, Levi Armstrong, Michael Ferguson, Mihai Pomarlan, Robert Haschke, Sachin Chitta, Sam Pfeiffer, Steven Peters, Severin Lemaignan, jrgnicho, ros-devel, simonschmeisser
+* Contributors: Alexis Ballier, Bastian Gaspers, Christian Dornhege, Dave Coleman, Gary Serving, Ioan A Sucan, Isaac I.Y. Saito, Jim Mainprice, Levi Armstrong, Michael Ferguson, Mihai Pomarlan, Robert Haschke, Sachin Chitta, Sam Pfeiffer, Steven Peters, Severin Lemaignan, jrgnicho, ros-devel, simonschmeisser
 
 0.6.15 (2015-01-20)
 -------------------

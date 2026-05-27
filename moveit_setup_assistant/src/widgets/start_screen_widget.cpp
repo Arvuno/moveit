@@ -285,7 +285,7 @@ void StartScreenWidget::loadFilesClick()
   // Check if there was a failure loading files
   if (!result)
   {
-    // Renable components
+    // Re-enable components
     urdf_file_->setDisabled(false);
     // srdf_file_->setDisabled(false);
     stack_path_->setDisabled(false);
@@ -329,7 +329,7 @@ bool StartScreenWidget::loadPackageSettings(bool show_warnings)
   if (!config_data_->setPackagePath(package_path_input))
   {
     if (show_warnings)
-      QMessageBox::critical(this, "Error Loading Files", "The specified path is not a directory or is not accessable");
+      QMessageBox::critical(this, "Error Loading Files", "The specified path is not a directory or is not accessible");
     return false;
   }
 
@@ -360,7 +360,7 @@ bool StartScreenWidget::loadPackageSettings(bool show_warnings)
 }
 
 // ******************************************************************************************
-// Load exisiting package files
+// Load existing package files
 // ******************************************************************************************
 bool StartScreenWidget::loadExistingFiles()
 {

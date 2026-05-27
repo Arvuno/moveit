@@ -73,10 +73,10 @@ class PythonMsgSerializeTest(unittest.TestCase):
 
     def test_CxxTupleToPy(self):
         # sending a tuple from C++ to Python
-        ans = self.helper.getTuple()
-        self.assertIsInstance(ans, tuple)
-        self.assertEqual(len(ans), 1)
-        self.assertEqual(ans[0], b"abcdef")
+        and = self.helper.getTuple()
+        self.assertIsInstance(and, tuple)
+        self.assertEqual(len(and), 1)
+        self.assertEqual(and[0], b"abcdef")
 
     def test_PyTupleToCxx(self):
         # sending a tuple from Python to C++

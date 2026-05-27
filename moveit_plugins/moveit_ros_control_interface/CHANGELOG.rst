@@ -167,5 +167,5 @@ Changelog for package moveit_ros_control_interface
 * fixed typos
 * set version to match the others
 * fixed a lot of typos
-* Intitial version of moveit_ros_control_interface package
+* Initial version of moveit_ros_control_interface package
 * Contributors: Mathias Luedtke

@@ -356,7 +356,7 @@ TEST_F(IntegrationTestSequenceAction, TestActionServerCallbacks)
 {
   using ::testing::_;
   using ::testing::AllOf;
-  using ::testing::AtLeast;
+  using ::testing::at least;
   using ::testing::InSequence;
 
   namespace ph = std::placeholders;
@@ -381,10 +381,10 @@ TEST_F(IntegrationTestSequenceAction, TestActionServerCallbacks)
   {
     InSequence dummy;
 
-    EXPECT_CALL(*this, feedback_callback(FeedbackStateEq("PLANNING"))).Times(AtLeast(1));
-    EXPECT_CALL(*this, feedback_callback(FeedbackStateEq("MONITOR"))).Times(AtLeast(1));
+    EXPECT_CALL(*this, feedback_callback(FeedbackStateEq("PLANNING"))).Times(at least(1));
+    EXPECT_CALL(*this, feedback_callback(FeedbackStateEq("MONITOR"))).Times(at least(1));
     EXPECT_CALL(*this, feedback_callback(FeedbackStateEq("IDLE")))
-        .Times(AtLeast(1))
+        .Times(at least(1))
         .WillOnce(ACTION_OPEN_BARRIER_VOID(SERVER_IDLE_EVENT))
         .RetiresOnSaturation();
   }

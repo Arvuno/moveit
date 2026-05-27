@@ -222,7 +222,7 @@ private:
    * These requirements are:
    *     - Names of the joints and given joint position match in size and are
    * non-zero
-   *     - The start state is withing the position limits
+   *     - The start state is within the position limits
    *     - The start state velocity is below
    * TrajectoryGenerator::VELOCITY_TOLERANCE
    */

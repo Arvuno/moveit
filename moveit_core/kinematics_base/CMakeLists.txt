@@ -5,7 +5,7 @@ set_target_properties(${MOVEIT_LIB_NAME} PROPERTIES VERSION "${${PROJECT_NAME}_V
 
 if(NOT CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
   # Avoid warnings about deprecated members of KinematicsBase when building KinematicsBase itself.
-  # TODO: remove when deperecated variables (tip_frame_, search_discretization_) are finally removed.
+  # TODO: remove when deprecated variables (tip_frame_, search_discretization_) are finally removed.
   target_compile_options(${MOVEIT_LIB_NAME} PRIVATE -Wno-deprecated-declarations)
 endif()
 

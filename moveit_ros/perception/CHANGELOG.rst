@@ -169,7 +169,7 @@ Changelog for package moveit_ros_perception
 
 0.10.2 (2018-10-24)
 -------------------
-* [fix] Eigen alignment issuses due to missing aligned allocation (`#1039 <https://github.com/ros-planning/moveit/issues/1039>`_)
+* [fix] Eigen alignment issues due to missing aligned allocation (`#1039 <https://github.com/ros-planning/moveit/issues/1039>`_)
 * [fix] DepthImageOctomapUpdater not found error (`#954 <https://github.com/ros-planning/moveit/issues/954>`_)
 * [fix] planning scene lock when octomap updates too quickly (`#920 <https://github.com/ros-planning/moveit/issues/920>`_)
 * [enhancement] error message in shape_mask (`#828 <https://github.com/ros-planning/moveit/issues/828>`_)
@@ -224,7 +224,7 @@ Changelog for package moveit_ros_perception
 
 0.9.2 (2016-11-05)
 ------------------
-* [Maintenace] Auto format codebase using clang-format (`#284 <https://github.com/ros-planning/moveit/issues/284>`_)
+* [Maintenance] Auto format codebase using clang-format (`#284 <https://github.com/ros-planning/moveit/issues/284>`_)
 * Contributors: Dave Coleman
 
 0.6.6 (2016-06-08)

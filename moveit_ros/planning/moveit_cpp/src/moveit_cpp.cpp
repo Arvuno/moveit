@@ -95,7 +95,7 @@ bool MoveItCpp::loadPlanningSceneMonitor(const PlanningSceneMonitorOptions& opti
 {
   planning_scene_monitor_ = std::make_shared<planning_scene_monitor::PlanningSceneMonitor>(options.robot_description,
                                                                                            tf_buffer_, options.name);
-  // Allows us to sycronize to Rviz and also publish collision objects to ourselves
+  // Allows us to synchronize to Rviz and also publish collision objects to ourselves
   ROS_DEBUG_STREAM_NAMED(LOGNAME, "Configuring Planning Scene Monitor");
   if (planning_scene_monitor_->getPlanningScene())
   {
@@ -117,7 +117,7 @@ bool MoveItCpp::loadPlanningSceneMonitor(const PlanningSceneMonitorOptions& opti
     return false;
   }
 
-  // Wait for complete state to be recieved
+  // Wait for complete state to be received
   if (options.wait_for_initial_state_timeout > 0.0)
   {
     return planning_scene_monitor_->getStateMonitor()->waitForCurrentState(ros::Time::now(),
@@ -243,7 +243,7 @@ bool MoveItCpp::execute(const std::string& group_name, const robot_trajectory::R
   moveit_msgs::RobotTrajectory robot_trajectory_msg;
   robot_trajectory->getRobotTrajectoryMsg(robot_trajectory_msg);
   // TODO: cambel
-  // blocking is the only valid option right now. Add non-bloking use case
+  // blocking is the only valid option right now. Add non-blocking use case
   if (blocking)
   {
     trajectory_execution_manager_->push(robot_trajectory_msg);

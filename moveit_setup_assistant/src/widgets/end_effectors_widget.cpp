@@ -485,7 +485,7 @@ void EndEffectorsWidget::doneEditing()
   // Check if this is an existing group
   if (!current_edit_effector_.empty())
   {
-    // Find the group we are editing based on the goup name string
+    // Find the group we are editing based on the group name string
     searched_data = findEffectorByName(current_edit_effector_);
   }
 
@@ -634,7 +634,7 @@ void EndEffectorsWidget::loadDataTable()
     ++row;
   }
 
-  // Reenable
+  // Re-enable
   data_table_->setUpdatesEnabled(true);  // prevent table from updating until we are completely done
   data_table_->setDisabled(false);       // make sure we disable it so that the cellChanged event is not called
 

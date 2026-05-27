@@ -115,7 +115,7 @@ struct CostSource
   /// The maximum bound of the AABB defining the volume responsible for this partial cost
   boost::array<double, 3> aabb_max;
 
-  /// The partial cost (the probability of existance for the object there is a collision with)
+  /// The partial cost (the probability of existence for the object there is a collision with)
   double cost;
 
   /// Get the volume of the AABB around the cost source

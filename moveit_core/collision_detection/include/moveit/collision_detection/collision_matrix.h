@@ -196,14 +196,14 @@ public:
     return entries_.size();
   }
 
-  /** @brief Set the default value for entries that include \e name but are not set explicity with setEntry().
+  /** @brief Set the default value for entries that include \e name but are not set explicitly with setEntry().
    *  @param name The name of the element for which to set the default value
    *  @param allowed If false, indicates that collisions between \e name and any other element must be checked for and
    *  no collisions will be ignored (AllowedCollision::NEVER). If true, indicates that collisions between \e name and
    *  any other element are ok and an explicit collision computation is not necessary (AllowedCollision::ALWAYS).*/
   void setDefaultEntry(const std::string& name, bool allowed);
 
-  /** @brief Set the default value for entries that include \e name but are not set explicity with setEntry().
+  /** @brief Set the default value for entries that include \e name but are not set explicitly with setEntry().
    *  @param name The name of the element for which to set the default value
    *  @param fn A callback function that is used to decide if collisions are allowed between \e name and some other
    *  element is expected here. */

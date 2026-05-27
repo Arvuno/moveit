@@ -108,7 +108,7 @@ Changelog for package moveit_commander
 
 1.0.6 (2020-08-19)
 ------------------
-* [maint]   Adapt repository for splitted moveit_resources layout (`#2199 <https://github.com/ros-planning/moveit/issues/2199>`_)
+* [maint]   Adapt repository for split moveit_resources layout (`#2199 <https://github.com/ros-planning/moveit/issues/2199>`_)
 * [feature] Exposed parameter wait_for_servers and getPlannerId() API in MoveGroup's Python API (`#2201 <https://github.com/ros-planning/moveit/issues/2201>`_)
 * Contributors: Gerard Canal, Robert Haschke, Michael Görner
 
@@ -138,7 +138,7 @@ Changelog for package moveit_commander
 1.0.2 (2019-06-28)
 ------------------
 * [feature]     Add get_jacobian_matrix to moveit_commander (`#1501 <https://github.com/ros-planning/moveit/issues/1501>`_)
-* [maintanance] Cleanup Python PlanningSceneInterface (`#1405 <https://github.com/ros-planning/moveit/issues/1405>`_, `#789 <https://github.com/ros-planning/moveit/issues/789>`_)
+* [maintenance] Cleanup Python PlanningSceneInterface (`#1405 <https://github.com/ros-planning/moveit/issues/1405>`_, `#789 <https://github.com/ros-planning/moveit/issues/789>`_)
 * Contributors: Bence Magyar, Robert Haschke, Ryosuke Tajima
 
 1.0.1 (2019-03-08)
@@ -229,7 +229,7 @@ Changelog for package moveit_commander
 0.6.1 (2016-04-28)
 ------------------
 * [feat] Add the possibility to choose description file `#43 <https://github.com/ros-planning/moveit_commander/issues/43>`_
-* [improve] support pyassimp 3.2. Looks like they changed their import path. robot_description should not be hardcoded to allow changing the name of the description file. This is usefull when working with several robots that do not share the same description file. `#45 <https://github.com/ros-planning/moveit_commander/issues/45>`_
+* [improve] support pyassimp 3.2. Looks like they changed their import path. robot_description should not be hardcoded to allow changing the name of the description file. This is useful when working with several robots that do not share the same description file. `#45 <https://github.com/ros-planning/moveit_commander/issues/45>`_
 * [improve] add queue_size option in planning_scene_interface.py `#41 <https://github.com/ros-planning/moveit_commander/issues/41>`_
 * Contributors: Dave Coleman, Isaac I.Y. Saito, Kei Okada, Michael Görner, buschbapti
 
@@ -266,7 +266,7 @@ Changelog for package moveit_commander
 0.5.6 (2014-03-24)
 ------------------
 * Added the calls necessary to manage path constraints.
-* fix joint and link acces on __getattr__  when trying to acces a joint and its paramaters throught
+* fix joint and link access on __getattr__  when trying to access a joint and its parameters throught
 * Contributors: Acorn, Emili Boronat, Sachin Chitta
 
 0.5.5 (2014-02-27)

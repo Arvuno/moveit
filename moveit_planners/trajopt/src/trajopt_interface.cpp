@@ -100,7 +100,7 @@ bool TrajOptInterface::solve(const planning_scene::PlanningSceneConstPtr& planni
   current_state->copyJointGroupPositions(joint_model_group, current_joint_values);
 
   // Current state is different from star state in general
-  ROS_INFO(" ======================================= Extract start state infromation");
+  ROS_INFO(" ======================================= Extract start state information");
   trajopt::DblVec start_joint_values = extractStartJointValues(req, group_joint_names);
 
   // check the start state for being empty or joint limit violiation
@@ -180,7 +180,7 @@ bool TrajOptInterface::solve(const planning_scene::PlanningSceneConstPtr& planni
   for (auto goal_cnt : req.goal_constraints)
   {
     JointPoseTermInfoPtr joint_pos_term(new JointPoseTermInfo);
-    // When using MotionPlanning Display in RViz, the created request has no name for the constriant
+    // When using MotionPlanning Display in RViz, the created request has no name for the constraint
     setJointPoseTermInfoParams(joint_pos_term, (goal_cnt.name != "") ? goal_cnt.name : "goal_tmp");
 
     trajopt::DblVec joint_goal_constraints;
@@ -204,7 +204,7 @@ bool TrajOptInterface::solve(const planning_scene::PlanningSceneConstPtr& planni
   problem_info.cnt_infos.push_back(joint_start_pos);
 
   ROS_INFO(" ======================================= Velocity Constraints, hard-coded");
-  // TODO: should be defined by user, its parametes should be added to setup.yaml
+  // TODO: should be defined by user, its parameters should be added to setup.yaml
   JointVelTermInfoPtr joint_vel(new JointVelTermInfo);
 
   joint_vel->coeffs = std::vector<double>(dof, 5.0);

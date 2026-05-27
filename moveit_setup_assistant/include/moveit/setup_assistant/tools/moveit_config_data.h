@@ -38,7 +38,7 @@
 
 #include <moveit/macros/class_forward.h>
 #include <moveit/planning_scene/planning_scene.h>  // for getting kinematic model
-#include <yaml-cpp/yaml.h>                         // outputing yaml config files
+#include <yaml-cpp/yaml.h>                         // outputting yaml config files
 #include <urdf/model.h>                            // to share throughout app
 #include <srdfdom/srdf_writer.h>                   // for writing srdf data
 
@@ -217,7 +217,7 @@ public:
   /// Full file-system path to urdf
   std::string urdf_path_;
 
-  /// Name of package containig urdf (note: this may be empty b/c user may not have urdf in pkg)
+  /// Name of package containing urdf (note: this may be empty b/c user may not have urdf in pkg)
   std::string urdf_pkg_name_;
 
   /// Path relative to urdf package (note: this may be same as urdf_path_)
@@ -472,7 +472,7 @@ public:
   bool deleteController(const std::string& controller_name);
 
   /**
-   * \brief Used for adding a sensor plugin configuation prameter to the sensor plugin configuration parameter list
+   * \brief Used for adding a sensor plugin configuration parameter to the sensor plugin configuration parameter list
    */
   void addGenericParameterToSensorPluginConfig(const std::string& name, const std::string& value = "",
                                                const std::string& comment = "");
@@ -483,7 +483,7 @@ public:
   void clearSensorPluginConfig();
 
   /**
-   * \brief Used for adding a sensor plugin configuation parameter to the sensor plugin configuration parameter list
+   * \brief Used for adding a sensor plugin configuration parameter to the sensor plugin configuration parameter list
    */
   const std::vector<std::map<std::string, GenericParameter>>& getSensorPluginConfig() const
   {

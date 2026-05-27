@@ -88,7 +88,7 @@ protected:
     {
       planner_instance_.reset(planner_plugin_loader_->createUnmanagedInstance(planner_plugin_name_));
       ASSERT_TRUE(planner_instance_->initialize(robot_model_, ph_.getNamespace()))
-          << "Initialzing the planner instance failed.";
+          << "Initializing the planner instance failed.";
     }
     catch (pluginlib::PluginlibException& ex)
     {
@@ -186,7 +186,7 @@ TEST_P(CommandPlannerTest, CheckEmptyPlannerIdForServiceRequest)
 }
 
 /**
- * @brief Check integrety against empty input
+ * @brief Check integrity against empty input
  */
 TEST_P(CommandPlannerTest, CheckPlanningContextRequestNull)
 {
@@ -196,7 +196,7 @@ TEST_P(CommandPlannerTest, CheckPlanningContextRequestNull)
 }
 
 /**
- * @brief Check that for the announced algorithmns getPlanningContext does not
+ * @brief Check that for the announced algorithms getPlanningContext does not
  * return nullptr
  */
 TEST_P(CommandPlannerTest, CheckPlanningContextRequest)

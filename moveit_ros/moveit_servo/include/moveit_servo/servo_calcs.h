@@ -196,7 +196,7 @@ private:
    */
   void removeDimension(Eigen::MatrixXd& matrix, Eigen::VectorXd& delta_x, unsigned int row_to_remove);
 
-  /* \brief Callback for joint subsription */
+  /* \brief Callback for joint subscription */
   void jointStateCB(const sensor_msgs::JointStateConstPtr& msg);
 
   /* \brief Command callbacks */
@@ -300,7 +300,7 @@ private:
   // True -> allow drift in this dimension. In the command frame. [x, y, z, roll, pitch, yaw]
   std::array<bool, 6> drift_dimensions_ = { { false, false, false, false, false, false } };
 
-  // The dimesions to control. In the command frame. [x, y, z, roll, pitch, yaw]
+  // The dimensions to control. In the command frame. [x, y, z, roll, pitch, yaw]
   std::array<bool, 6> control_dimensions_ = { { true, true, true, true, true, true } };
 
   // input_mutex_ is used to protect the state below it

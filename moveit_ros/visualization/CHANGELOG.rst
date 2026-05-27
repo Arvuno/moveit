@@ -392,7 +392,7 @@ Changelog for package moveit_ros_visualization
 * new method MoveGroup::getDefaultPlannerId(const std::string &group)
   ... to retrieve default planner config from param server
   moved corresponding code from rviz plugin to MoveGroup interface
-  to facilitate re-use
+  to facilitate reuse
 * correctly initialize scene robot's parameters after initialization
   - loaded parameters were ignored
   - changed default alpha value to 1 to maintain previous behaviour
@@ -426,7 +426,7 @@ Changelog for package moveit_ros_visualization
 * load / save rviz' workspace config
 * saves robot name to db from moveit. also robot name accessible through robot interface python wrapper
 * Added install rule to install moveit_joy.py.
-* motion_planning_frame_planning: use /default_planner_config parma to specify default planning algorithm
+* motion_planning_frame_planning: use /default_planner_config param to specify default planning algorithm
 * Avoid adding a slash if getMoveGroupNS() is empty.
   If the getMoveGroupNS() returns an empty string, ros::names::append() inserts a slash in front of 'right', which changes it to a global name.
   Checking getMoveGroupNS() before calling append removes the issue.
@@ -486,7 +486,7 @@ Changelog for package moveit_ros_visualization
 * moved planning_attempts down one row in gui to maintain gui width
 * Added field next to planning_time for planning_attempts
   Now, ParallelPlanner terminates either due to timeout, or due to this many attempts.
-  Note, that ParallelPlanner run's Dijkstra's on all the nodes of all the sucessful plans (hybridize==true).
+  Note, that ParallelPlanner run's Dijkstra's on all the nodes of all the successful plans (hybridize==true).
 * adding PoseStamped topic to move the interactive marker from other ros nodes
   such as joystick programs.
 * motion_planning_rviz_plugin: add move_group namespace option

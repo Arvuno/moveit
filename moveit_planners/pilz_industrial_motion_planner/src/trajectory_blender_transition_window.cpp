@@ -169,7 +169,7 @@ bool pilz_industrial_motion_planner::TrajectoryBlenderTransitionWindow::validate
           req.first_trajectory->getLastWayPoint(), req.second_trajectory->getFirstWayPoint(), req.group_name, EPSILON))
   {
     ROS_ERROR_STREAM(
-        "During blending the last point of the preceding and the first point of the succeding trajectory differ");
+        "During blending the last point of the preceding and the first point of the succeeding trajectory differ");
     error_code.val = moveit_msgs::MoveItErrorCodes::INVALID_MOTION_PLAN;
     return false;
   }
@@ -267,7 +267,7 @@ bool pilz_industrial_motion_planner::TrajectoryBlenderTransitionWindow::searchIn
   // (last point of the first trajectory, first point of the second trajectory)
   Eigen::Isometry3d circ_pose = req.first_trajectory->getLastWayPoint().getFrameTransform(req.link_name);
 
-  // Searh for intersection points according to distance
+  // Search for intersection points according to distance
   if (!linearSearchIntersectionPoint(req.link_name, circ_pose.translation(), req.blend_radius, req.first_trajectory,
                                      true, first_interse_index))
   {

@@ -126,7 +126,7 @@ PerceptionWidget::PerceptionWidget(QWidget* parent, const MoveItConfigDataPtr& c
   max_update_rate_field_->setMaximumWidth(400);
   point_cloud_form_layout->addRow("Max Update Rate:", max_update_rate_field_);
 
-  // Piont Cloud form layout
+  // Point Cloud form layout
   point_cloud_group_->setLayout(point_cloud_form_layout);
   layout->addWidget(point_cloud_group_);
 
@@ -328,7 +328,7 @@ void PerceptionWidget::loadSensorPluginsComboBox()
   sensor_plugin_field_->addItem("None");
   sensor_plugin_field_->setCurrentIndex(0);
 
-  // Add the two avilable plugins to combo box
+  // Add the two available plugins to combo box
   sensor_plugin_field_->addItem("Point Cloud");
   sensor_plugin_field_->addItem("Depth Map");
 
